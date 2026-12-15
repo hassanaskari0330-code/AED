@@ -1,10 +1,33 @@
-
-
 # Associate Everything Detected: Facilitating Tracking-by-Detection to the Unknown
-[![arXiv](https://img.shields.io/badge/arXiv-2409.09293-red.svg)](https://arxiv.org/abs/2409.09293)
-[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-tao)](https://paperswithcode.com/sota/multi-object-tracking-on-tao?p=associate-everything-detected-facilitating)
-[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-sportsmot)](https://paperswithcode.com/sota/multi-object-tracking-on-sportsmot?p=associate-everything-detected-facilitating)
-[![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-dancetrack)](https://paperswithcode.com/sota/multi-object-tracking-on-dancetrack?p=associate-everything-detected-facilitating)
+
+Associate Everything Detected: Facilitating Tracking-by-Detection to the Unknown
+
+[![arXiv](https://img.shields.io/badge/arXiv-2409.09293-red.svg)](https://arxiv.org/abs/2409.09293) [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-tao)](https://paperswithcode.com/sota/multi-object-tracking-on-tao?p=associate-everything-detected-facilitating) [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-sportsmot)](https://paperswithcode.com/sota/multi-object-tracking-on-sportsmot?p=associate-everything-detected-facilitating) [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/associate-everything-detected-facilitating/multi-object-tracking-on-dancetrack)](https://paperswithcode.com/sota/multi-object-tracking-on-dancetrack?p=associate-everything-detected-facilitating)
+
+## Table of contents
+
+- [Abstract](#abstract)
+- [News🔥](#news)
+- [Main Results](#main-results)
+- [TAO Test Set](#tao-test-set)
+- [SportsMOT Test Set](#sportsmot-test-set)
+- [DanceTrack Test Set](#dancetrack-test-set)
+- [Installation](#installation)
+- [Requirements](#requirements)
+- [Dataset preparation](#dataset-preparation)
+- [TAO Dataset](#tao-dataset)
+- [SportsMOT Dataset](#sportsmot-dataset)
+- [DanceTrack Dataset](#dancetrack-dataset)
+- [Detection Results](#detection-results)
+- [Training](#training)
+- [Inference](#inference)
+- [Evaluations (Optional)](#evaluations-optional)
+- [TAO](#tao)
+- [SportsMOT & DanceTrack](#sportsmot--dancetrack)
+- [Demo (AED + GroundingDINO)](#demo-aed--groundingdino)
+- [Acknowledgements & Citation](#acknowledgements--citation)
+
+---
 
 This repository is an official implementation of the paper [Associate Everything Detected: Facilitating Tracking-by-Detection to the Unknown](https://arxiv.org/abs/2409.09293).
 
@@ -135,7 +158,7 @@ Here are the details for the json files:
 │           ├── train
 │           └── val
 └──...
-   
+
 ```
 ## Training
 Download coco pretrained weight from [here (Deformable DETR + iterative bounding box refinement)](https://drive.google.com/file/d/1JYKyRYzUH7uo9eVfDaVCiaIGZb5YTCuI/view) first.
@@ -191,7 +214,7 @@ You need to use [TrackEval](https://github.com/JonathonLuiten/TrackEval) for eva
 ```bash
 # move to the path of AED
 cd <AED_HOME>
-# e.g. 
+# e.g.
 # bash eval_sportsmot.sh \
 # ./data/SportsMOT/dataset/val \
 # ./data/SportsMOT/splits_txt/val.txt \
@@ -239,3 +262,11 @@ If you find this work useful, please consider to cite our paper:
   year={2024}
 }
 ```
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
